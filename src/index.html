@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Burger Chaos</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div><h1>🍔 BURGER CHAOS</h1><p>Die Küche ist heiß. Die Kunden sind... seltsam.</p></div>
+<div class="stats"><span>💰 <b id="money">0</b></span><span>⭐ <b id="score">0</b></span><span>⏱️ <b id="clock">60</b></span></div></header>
+<main><section class="scene"><div id="scene3d"></div><div class="order" id="order">Bestellung wird geladen...</div><div class="customer" id="customer">🧍‍♂️</div><div class="bubble" id="bubble">Ich hätte gern einen Burger!</div></section>
+<section class="panel"><h2>🧑‍🍳 Burger zusammenbauen</h2><p class="hint">Klicke Zutaten in der richtigen Reihenfolge. Dann SERVIEREN!</p>
+<div class="ingredients" id="ingredients"></div><div class="stack" id="stack"><div class="empty">Dein Burger erscheint hier 🍽️</div></div>
+<div class="actions"><button id="clear">🧹 Neu anfangen</button><button class="serve" id="serve">🔔 SERVIEREN!</button></div><p id="feedback">Mach deinen ersten Burger!</p></section></main>
+<footer>WAS KANN SCHON SCHIEFGEHEN?™</footer><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script><script src="game.js"></script></body></html>
